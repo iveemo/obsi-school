@@ -3,7 +3,7 @@ tags:
   - itsi
   - 5te_klasse
 created: 2026-11-20T20:57:14+01:00
-modified: 2026-11-20T22:45:14+01:00
+modified: 2026-11-20T22:46:28+01:00
 ---
 Honestly ka wie du die ppt dann gestaltest aba die die 4# header sind nur unterpunkte heißt die kannst du entweder das alls zweite folie nach den 3# header machen oder eif nur erwähnen (bei card testing ig kanns eif dar stehn und ich sag dann was gemeint ist). sonst lass ich dir den freirum wie du denkst dass es am besten ist
 

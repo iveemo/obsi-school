@@ -10,7 +10,7 @@
   "livePreview": true,
   "strictLineBreaks": false,
   "newLinkFormat": "shortest",
-  "attachmentFolderPath": "bilder",
+  "attachmentFolderPath": "images",
   "trashOption": "none",
   "alwaysUpdateLinks": true,
   "spellcheck": false,
